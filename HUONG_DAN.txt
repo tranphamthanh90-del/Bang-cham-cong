@@ -1,0 +1,18 @@
+HƯỚNG DẪN BẢN v6 — CHIA SẺ ZALO CHỈ XEM TỰ ĐỘNG ĐỒNG BỘ + GOOGLE SHEET
+======================================================================
+Tác giả ứng dụng: Trần Phạm Thành
+
+TÍNH NĂNG MỚI BẢN v6:
+1. Chia sẻ trực tiếp qua Zalo (Chế độ Chỉ Xem — Read-Only):
+   - Nhấn nút "🔗 Zalo" hoặc "🔗 Share Zalo (Chỉ xem)" ngay trong ứng dụng chủ.
+   - Chọn chia sẻ "Riêng 1 công trình" (VD: chỉ Công trình Tân Phú) hoặc "Toàn bộ các công trình".
+   - Gửi đường link sang Zalo: người nhận nhấn vào xem ngay trên Zalo, KHÔNG cần cài app, KHÔNG có quyền thêm/sửa/xóa.
+2. Tự đồng bộ thời gian thực từ ứng dụng chủ:
+   - Mỗi lần bạn nhập ngày công, tăng ca hoặc lương trên ứng dụng chủ -> App tự lưu lên Google Sheet sau ~2 giây.
+   - Màn hình của người đang xem qua link Zalo tự động cập nhật dữ liệu mới mỗi 25 giây (hoặc khi họ bấm nút "🔄 Làm mới" / quay lại cửa sổ Zalo).
+
+HƯỚNG DẪN CẬP NHẬT APPS SCRIPT (CHỈ LÀM 1 LẦN):
+- Nếu bạn chưa cài Google Sheet: tạo 1 file Google Sheet -> Tiện ích mở rộng -> Apps Script -> dán nội dung file "Google_Apps_Script_Code.gs" -> Triển khai -> Ứng dụng web -> Quyền truy cập: "Bất kỳ ai (Anyone)" -> copy link /exec dán vào nút "☁️ Sheet" trong app.
+- Nếu bạn đã cài bản v5 trước đó:
+  + Mở lại Apps Script của file Google Sheet cũ -> dán đè mã mới trong "Google_Apps_Script_Code.gs" -> nhấn Lưu.
+  + Vào "Triển khai" -> "Quản lý các tùy chọn triển khai" -> bấm biểu tượng Bút chì (Chỉnh sửa) -> mục Phiên bản chọn "Phiên bản mới" -> bấm "Triển khai" (link /exec cũ được giữ nguyên, không cần dán lại).
